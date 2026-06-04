@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi I'm Pari Yadav
+BBA (Business Analytics) Student
+BS in Data Science & Applications, IIT Madras
 
-<!--
-**pariyadav-ds/pariyadav-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently Learning- Python, Statistics, Data Analytics, Business Analytics
+Projects- Stress Detection System using Python and MySQL
 
-Here are some ideas to get you started:
+Delhi, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Goals for 2026
+Build strong foundations in Data Science
+Learn SQL and Power BI
+Create analytics projects
+Grow my GitHub portfolio
