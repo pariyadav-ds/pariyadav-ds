@@ -1,5 +1,5 @@
 Hi I'm Pari Yadav
-BBA (Business Analytics) Student
+BTech CSE Student
 BS in Data Science & Applications, IIT Madras
 
 Currently Learning- Python, Statistics, Data Analytics, Business Analytics
